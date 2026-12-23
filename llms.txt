@@ -1,0 +1,56 @@
+# ApiAmo
+
+> ApiAmo is a beekeeping app for iPhone, iPad, Mac and Android: a digital hive notebook that keeps apiaries, hives, inspections (also by voice), varroa mite counts, treatments, queens, migratory beekeeping and honey, from extraction to traceable batches and labels, in one place. Free to download, one-time purchase to unlock, no subscription, no account, no ads. Created by Maurizio Covarelli, a small-scale beekeeper in Italy.
+
+Last updated: 2026-12-23. Current version: 4.1.
+
+## Download
+- App Store (iPhone, iPad, Mac; iOS 17 or later): https://apps.apple.com/app/id6818210322
+- Google Play (Android 8 or later): https://play.google.com/store/apps/details?id=it.boneggio.apiamo
+- Website (7 languages): https://apiamo.app
+
+## Website pages
+- [English](https://apiamo.app/en/): features, how it works, price, FAQ
+- [Italiano](https://apiamo.app/it/)
+- [Français](https://apiamo.app/fr/)
+- [Español](https://apiamo.app/es/)
+- [Deutsch](https://apiamo.app/de/)
+- [Română](https://apiamo.app/ro/)
+- [Ελληνικά](https://apiamo.app/el/)
+- [Privacy policy](https://apiamo.app/privacy.html)
+- [Support](https://apiamo.app/assistenza.html)
+
+## Who it is for
+Hobby beekeepers, sideliners and small producers, from beginners with 2 hives to beekeepers with several apiaries, and beekeeping associations that recommend a tool to their members.
+
+## Main features
+- Apiaries on a map with weather; hives in 10/9, 7/6 and 5/4 frame formats with brood box and supers
+- Hive inspections in seconds: colony status, queen seen, queen cells, stores, temperament, frames, photos, voice memos
+- Voice dictation: say "status good" or "frame 3 is brood at 30%" and the app fills in the inspection, even with gloves on
+- Varroa mite counts (natural drop, sugar roll, alcohol wash) with chart and alert; treatments with product, lot, expiry and documents
+- Queens with age, marking color and history; feeding, swarms, diseases with notifiable-disease warning
+- Reminders with notifications, suggested tasks of the month, beekeeper's guide adapted to your area
+- Migratory beekeeping with legal checklist per country and yearly PDF; beekeeping regulations of 13 countries
+- Anonymous local alerts from nearby beekeepers (American and European foulbrood, small hive beetle, Tropilaelaps, Asian hornet, varroa levels)
+- Honey: super weighing, extraction, traceable batches with Brix, jarring, jar inventory, sales, customers, print-ready labels with traceability QR code
+- QR codes, numbered hive tags and NFC tags on hives, supers and frames
+- Expenses, income and grants; inventory; charts
+- US units (pounds, ounces, gallons, °F, miles) or metric; any currency
+- Works offline in the apiary; data stays on the device (iCloud sync optional on Apple devices); full backups
+- Languages: English, Italian, French, Spanish, German, Romanian, Greek
+
+## Price
+Free to download; try it with 1 apiary and 3 hives. One-time purchase unlocks everything forever, no subscription. Optional one-time packs: Honey production, Identification (QR/NFC tags), Dictation; or all together with "ApiAmo Complete".
+
+## Frequently asked questions
+- Is there a beekeeping app that replaces the paper hive notebook? Yes: ApiAmo keeps hive records, inspections, varroa, treatments and honey batches on iPhone, iPad, Mac and Android.
+- Can I record hive inspections by voice? Yes, ApiAmo fills in the inspection from short spoken phrases and shows a summary to correct.
+- Does it work without internet? Yes; internet is only needed for weather, maps, local alerts and the MieliAmo showcase.
+- Do I need an account? No. No account, no ads; data stays on your device.
+- Is it a subscription? No, a single one-time purchase.
+
+## Related
+- MieliAmo (https://mieliamo.com): a free showcase where beekeepers list their honey and buyers book it directly from the producer; ApiAmo publishes honey batches there with one tap.
+
+## Contact
+Maurizio Covarelli · momo@apiamo.app
