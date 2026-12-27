@@ -2,7 +2,7 @@
 
 > ApiAmo is a beekeeping app for iPhone, iPad, Mac and Android: a digital hive notebook that keeps apiaries, hives, inspections (also by voice), varroa mite counts, treatments, queens, migratory beekeeping and honey, from extraction to traceable batches and labels, in one place. Free to download, one-time purchase to unlock, no subscription, no account, no ads. Created by Maurizio Covarelli, a small-scale beekeeper in Italy.
 
-Last updated: 2026-12-23. Current version: 4.1.
+Last updated: 2026-12-27. Current version: 4.2.
 
 ## Download
 - App Store (iPhone, iPad, Mac; iOS 17 or later): https://apps.apple.com/app/id6818210322
@@ -27,7 +27,7 @@ Hobby beekeepers, sideliners and small producers, from beginners with 2 hives to
 - Apiaries on a map with weather; hives in 10/9, 7/6 and 5/4 frame formats with brood box and supers
 - Hive inspections in seconds: colony status, queen seen, queen cells, stores, temperament, frames, photos, voice memos
 - Voice dictation: say "status good" or "frame 3 is brood at 30%" and the app fills in the inspection, even with gloves on
-- Varroa mite counts (natural drop, sugar roll, alcohol wash) with chart and alert; treatments with product, lot, expiry and documents
+- Varroa mite counts (natural drop, sugar roll, alcohol, CO2 or soapy water wash) with chart and alert; treatments with method and active ingredient (oxalic acid, formic acid, thymol, amitraz...), product, lot, expiry and documents; methods without medicines (brood break, drone brood removal, trapping comb)
 - Queens with age, marking color and history; feeding, swarms, diseases with notifiable-disease warning
 - Reminders with notifications, suggested tasks of the month, beekeeper's guide adapted to your area
 - Migratory beekeeping with legal checklist per country and yearly PDF; beekeeping regulations of 13 countries
